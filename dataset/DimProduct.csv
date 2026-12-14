@@ -1,0 +1,151 @@
+﻿ProductID,ProductFamilyID,ProductFamilyName,ProductName,Category,UnitSize,PackSize,BaseRetailPriceEUR
+P001,F001,Arabica Ground Coffee 125 g,Arabica Ground Coffee 125 g x1,Coffee,125 g,1,5.38
+P002,F001,Arabica Ground Coffee 125 g,Arabica Ground Coffee 125 g x3,Coffee,125 g,3,15.17
+P003,F001,Arabica Ground Coffee 125 g,Arabica Ground Coffee 125 g x6,Coffee,125 g,6,28.73
+P004,F001,Arabica Ground Coffee 125 g,Arabica Ground Coffee 125 g x12,Coffee,125 g,12,54.23
+P005,F002,Dark Roast Coffee 125 g,Dark Roast Coffee 125 g x1,Coffee,125 g,1,7.21
+P006,F002,Dark Roast Coffee 125 g,Dark Roast Coffee 125 g x3,Coffee,125 g,3,20.33
+P007,F002,Dark Roast Coffee 125 g,Dark Roast Coffee 125 g x6,Coffee,125 g,6,38.5
+P008,F002,Dark Roast Coffee 125 g,Dark Roast Coffee 125 g x12,Coffee,125 g,12,72.68
+P009,F003,Instant Coffee 125 g,Instant Coffee 125 g x1,Coffee,125 g,1,13.1
+P010,F003,Instant Coffee 125 g,Instant Coffee 125 g x3,Coffee,125 g,3,36.94
+P011,F003,Instant Coffee 125 g,Instant Coffee 125 g x6,Coffee,125 g,6,69.95
+P012,F003,Instant Coffee 125 g,Instant Coffee 125 g x12,Coffee,125 g,12,132.05
+P013,F004,Decaf Coffee 125 g,Decaf Coffee 125 g x1,Coffee,125 g,1,10.21
+P014,F004,Decaf Coffee 125 g,Decaf Coffee 125 g x3,Coffee,125 g,3,28.79
+P015,F004,Decaf Coffee 125 g,Decaf Coffee 125 g x6,Coffee,125 g,6,54.52
+P016,F004,Decaf Coffee 125 g,Decaf Coffee 125 g x12,Coffee,125 g,12,102.92
+P017,F005,Espresso Beans 125 g,Espresso Beans 125 g x1,Coffee,125 g,1,11.61
+P018,F005,Espresso Beans 125 g,Espresso Beans 125 g x3,Coffee,125 g,3,32.74
+P019,F005,Espresso Beans 125 g,Espresso Beans 125 g x6,Coffee,125 g,6,62.0
+P020,F005,Espresso Beans 125 g,Espresso Beans 125 g x12,Coffee,125 g,12,117.03
+P021,F006,Beef Bone Broth 480 ml,Beef Bone Broth 480 ml x1,Broths,480 ml,1,9.77
+P022,F006,Beef Bone Broth 480 ml,Beef Bone Broth 480 ml x3,Broths,480 ml,3,27.55
+P023,F006,Beef Bone Broth 480 ml,Beef Bone Broth 480 ml x6,Broths,480 ml,6,52.17
+P024,F006,Beef Bone Broth 480 ml,Beef Bone Broth 480 ml x12,Broths,480 ml,12,98.48
+P025,F007,Chicken Broth 480 ml,Chicken Broth 480 ml x1,Broths,480 ml,1,11.07
+P026,F007,Chicken Broth 480 ml,Chicken Broth 480 ml x3,Broths,480 ml,3,31.22
+P027,F007,Chicken Broth 480 ml,Chicken Broth 480 ml x6,Broths,480 ml,6,59.11
+P028,F007,Chicken Broth 480 ml,Chicken Broth 480 ml x12,Broths,480 ml,12,111.59
+P029,F008,Vegetable Broth 480 ml,Vegetable Broth 480 ml x1,Broths,480 ml,1,6.83
+P030,F008,Vegetable Broth 480 ml,Vegetable Broth 480 ml x3,Broths,480 ml,3,19.26
+P031,F008,Vegetable Broth 480 ml,Vegetable Broth 480 ml x6,Broths,480 ml,6,36.47
+P032,F008,Vegetable Broth 480 ml,Vegetable Broth 480 ml x12,Broths,480 ml,12,68.85
+P033,F009,Collagen Broth 480 ml,Collagen Broth 480 ml x1,Broths,480 ml,1,7.2
+P034,F009,Collagen Broth 480 ml,Collagen Broth 480 ml x3,Broths,480 ml,3,20.3
+P035,F009,Collagen Broth 480 ml,Collagen Broth 480 ml x6,Broths,480 ml,6,38.45
+P036,F009,Collagen Broth 480 ml,Collagen Broth 480 ml x12,Broths,480 ml,12,72.58
+P037,F010,Turkey Broth 480 ml,Turkey Broth 480 ml x1,Broths,480 ml,1,11.21
+P038,F010,Turkey Broth 480 ml,Turkey Broth 480 ml x3,Broths,480 ml,3,31.61
+P039,F010,Turkey Broth 480 ml,Turkey Broth 480 ml x6,Broths,480 ml,6,59.86
+P040,F010,Turkey Broth 480 ml,Turkey Broth 480 ml x12,Broths,480 ml,12,113.0
+P041,F011,Collagen Powder 250 g,Collagen Powder 250 g x1,Supplements,250 g,1,6.65
+P042,F011,Collagen Powder 250 g,Collagen Powder 250 g x3,Supplements,250 g,3,18.75
+P043,F011,Collagen Powder 250 g,Collagen Powder 250 g x6,Supplements,250 g,6,35.51
+P044,F011,Collagen Powder 250 g,Collagen Powder 250 g x12,Supplements,250 g,12,67.03
+P045,F012,Vitamin Blend 250 g,Vitamin Blend 250 g x1,Supplements,250 g,1,4.08
+P046,F012,Vitamin Blend 250 g,Vitamin Blend 250 g x3,Supplements,250 g,3,11.51
+P047,F012,Vitamin Blend 250 g,Vitamin Blend 250 g x6,Supplements,250 g,6,21.79
+P048,F012,Vitamin Blend 250 g,Vitamin Blend 250 g x12,Supplements,250 g,12,41.13
+P049,F013,Plant Protein 250 g,Plant Protein 250 g x1,Supplements,250 g,1,11.02
+P050,F013,Plant Protein 250 g,Plant Protein 250 g x3,Supplements,250 g,3,31.08
+P051,F013,Plant Protein 250 g,Plant Protein 250 g x6,Supplements,250 g,6,58.85
+P052,F013,Plant Protein 250 g,Plant Protein 250 g x12,Supplements,250 g,12,111.08
+P053,F014,Electrolyte Powder 250 g,Electrolyte Powder 250 g x1,Supplements,250 g,1,8.7
+P054,F014,Electrolyte Powder 250 g,Electrolyte Powder 250 g x3,Supplements,250 g,3,24.53
+P055,F014,Electrolyte Powder 250 g,Electrolyte Powder 250 g x6,Supplements,250 g,6,46.46
+P056,F014,Electrolyte Powder 250 g,Electrolyte Powder 250 g x12,Supplements,250 g,12,87.7
+P057,F015,Fiber Blend 250 g,Fiber Blend 250 g x1,Supplements,250 g,1,5.03
+P058,F015,Fiber Blend 250 g,Fiber Blend 250 g x3,Supplements,250 g,3,14.18
+P059,F015,Fiber Blend 250 g,Fiber Blend 250 g x6,Supplements,250 g,6,26.86
+P060,F015,Fiber Blend 250 g,Fiber Blend 250 g x12,Supplements,250 g,12,50.7
+P061,F016,Lentil Soup 400 ml,Lentil Soup 400 ml x1,Soups,400 ml,1,4.71
+P062,F016,Lentil Soup 400 ml,Lentil Soup 400 ml x3,Soups,400 ml,3,13.28
+P063,F016,Lentil Soup 400 ml,Lentil Soup 400 ml x6,Soups,400 ml,6,25.15
+P064,F016,Lentil Soup 400 ml,Lentil Soup 400 ml x12,Soups,400 ml,12,47.48
+P065,F017,Tomato Soup 400 ml,Tomato Soup 400 ml x1,Soups,400 ml,1,12.88
+P066,F017,Tomato Soup 400 ml,Tomato Soup 400 ml x3,Soups,400 ml,3,36.32
+P067,F017,Tomato Soup 400 ml,Tomato Soup 400 ml x6,Soups,400 ml,6,68.78
+P068,F017,Tomato Soup 400 ml,Tomato Soup 400 ml x12,Soups,400 ml,12,129.83
+P069,F018,Chicken Soup 400 ml,Chicken Soup 400 ml x1,Soups,400 ml,1,7.21
+P070,F018,Chicken Soup 400 ml,Chicken Soup 400 ml x3,Soups,400 ml,3,20.33
+P071,F018,Chicken Soup 400 ml,Chicken Soup 400 ml x6,Soups,400 ml,6,38.5
+P072,F018,Chicken Soup 400 ml,Chicken Soup 400 ml x12,Soups,400 ml,12,72.68
+P073,F019,Mushroom Soup 400 ml,Mushroom Soup 400 ml x1,Soups,400 ml,1,10.55
+P074,F019,Mushroom Soup 400 ml,Mushroom Soup 400 ml x3,Soups,400 ml,3,29.75
+P075,F019,Mushroom Soup 400 ml,Mushroom Soup 400 ml x6,Soups,400 ml,6,56.34
+P076,F019,Mushroom Soup 400 ml,Mushroom Soup 400 ml x12,Soups,400 ml,12,106.34
+P077,F020,Vegetable Soup 400 ml,Vegetable Soup 400 ml x1,Soups,400 ml,1,5.71
+P078,F020,Vegetable Soup 400 ml,Vegetable Soup 400 ml x3,Soups,400 ml,3,16.1
+P079,F020,Vegetable Soup 400 ml,Vegetable Soup 400 ml x6,Soups,400 ml,6,30.49
+P080,F020,Vegetable Soup 400 ml,Vegetable Soup 400 ml x12,Soups,400 ml,12,57.56
+P081,F021,Stuffed Peppers 250 g,Stuffed Peppers 250 g x1,Ready Meals,250 g,1,10.92
+P082,F021,Stuffed Peppers 250 g,Stuffed Peppers 250 g x3,Ready Meals,250 g,3,30.79
+P083,F021,Stuffed Peppers 250 g,Stuffed Peppers 250 g x6,Ready Meals,250 g,6,58.31
+P084,F021,Stuffed Peppers 250 g,Stuffed Peppers 250 g x12,Ready Meals,250 g,12,110.07
+P085,F022,Rice Bowl 250 g,Rice Bowl 250 g x1,Ready Meals,250 g,1,11.75
+P086,F022,Rice Bowl 250 g,Rice Bowl 250 g x3,Ready Meals,250 g,3,33.13
+P087,F022,Rice Bowl 250 g,Rice Bowl 250 g x6,Ready Meals,250 g,6,62.74
+P088,F022,Rice Bowl 250 g,Rice Bowl 250 g x12,Ready Meals,250 g,12,118.44
+P089,F023,Chickpea Stew 250 g,Chickpea Stew 250 g x1,Ready Meals,250 g,1,12.83
+P090,F023,Chickpea Stew 250 g,Chickpea Stew 250 g x3,Ready Meals,250 g,3,36.18
+P091,F023,Chickpea Stew 250 g,Chickpea Stew 250 g x6,Ready Meals,250 g,6,68.51
+P092,F023,Chickpea Stew 250 g,Chickpea Stew 250 g x12,Ready Meals,250 g,12,129.33
+P093,F024,Vegetable Stew 250 g,Vegetable Stew 250 g x1,Ready Meals,250 g,1,10.07
+P094,F024,Vegetable Stew 250 g,Vegetable Stew 250 g x3,Ready Meals,250 g,3,28.4
+P095,F024,Vegetable Stew 250 g,Vegetable Stew 250 g x6,Ready Meals,250 g,6,53.77
+P096,F024,Vegetable Stew 250 g,Vegetable Stew 250 g x12,Ready Meals,250 g,12,101.51
+P097,F025,Pasta Bowl 250 g,Pasta Bowl 250 g x1,Ready Meals,250 g,1,4.65
+P098,F025,Pasta Bowl 250 g,Pasta Bowl 250 g x3,Ready Meals,250 g,3,13.11
+P099,F025,Pasta Bowl 250 g,Pasta Bowl 250 g x6,Ready Meals,250 g,6,24.83
+P100,F025,Pasta Bowl 250 g,Pasta Bowl 250 g x12,Ready Meals,250 g,12,46.87
+P101,F026,Oat Bites 80 g,Oat Bites 80 g x1,Snacks,80 g,1,12.32
+P102,F026,Oat Bites 80 g,Oat Bites 80 g x3,Snacks,80 g,3,34.74
+P103,F026,Oat Bites 80 g,Oat Bites 80 g x6,Snacks,80 g,6,65.79
+P104,F026,Oat Bites 80 g,Oat Bites 80 g x12,Snacks,80 g,12,124.19
+P105,F027,Nut Mix 80 g,Nut Mix 80 g x1,Snacks,80 g,1,6.59
+P106,F027,Nut Mix 80 g,Nut Mix 80 g x3,Snacks,80 g,3,18.58
+P107,F027,Nut Mix 80 g,Nut Mix 80 g x6,Snacks,80 g,6,35.19
+P108,F027,Nut Mix 80 g,Nut Mix 80 g x12,Snacks,80 g,12,66.43
+P109,F028,Fruit Bites 80 g,Fruit Bites 80 g x1,Snacks,80 g,1,4.51
+P110,F028,Fruit Bites 80 g,Fruit Bites 80 g x3,Snacks,80 g,3,12.72
+P111,F028,Fruit Bites 80 g,Fruit Bites 80 g x6,Snacks,80 g,6,24.08
+P112,F028,Fruit Bites 80 g,Fruit Bites 80 g x12,Snacks,80 g,12,45.46
+P113,F029,Protein Bar 80 g,Protein Bar 80 g x1,Snacks,80 g,1,12.83
+P114,F029,Protein Bar 80 g,Protein Bar 80 g x3,Snacks,80 g,3,36.18
+P115,F029,Protein Bar 80 g,Protein Bar 80 g x6,Snacks,80 g,6,68.51
+P116,F029,Protein Bar 80 g,Protein Bar 80 g x12,Snacks,80 g,12,129.33
+P117,F030,Seed Crackers 80 g,Seed Crackers 80 g x1,Snacks,80 g,1,11.54
+P118,F030,Seed Crackers 80 g,Seed Crackers 80 g x3,Snacks,80 g,3,32.54
+P119,F030,Seed Crackers 80 g,Seed Crackers 80 g x6,Snacks,80 g,6,61.62
+P120,F030,Seed Crackers 80 g,Seed Crackers 80 g x12,Snacks,80 g,12,116.32
+P121,F031,Lemon Drink 250 ml,Lemon Drink 250 ml x1,Beverages,250 ml,1,11.99
+P122,F031,Lemon Drink 250 ml,Lemon Drink 250 ml x6,Beverages,250 ml,6,64.03
+P123,F031,Lemon Drink 250 ml,Lemon Drink 250 ml x12,Beverages,250 ml,12,120.86
+P124,F032,Ginger Drink 250 ml,Ginger Drink 250 ml x1,Beverages,250 ml,1,9.37
+P125,F032,Ginger Drink 250 ml,Ginger Drink 250 ml x6,Beverages,250 ml,6,50.04
+P126,F032,Ginger Drink 250 ml,Ginger Drink 250 ml x12,Beverages,250 ml,12,94.45
+P127,F033,Berry Drink 250 ml,Berry Drink 250 ml x1,Beverages,250 ml,1,8.79
+P128,F033,Berry Drink 250 ml,Berry Drink 250 ml x6,Beverages,250 ml,6,46.94
+P129,F033,Berry Drink 250 ml,Berry Drink 250 ml x12,Beverages,250 ml,12,88.6
+P130,F034,Herbal Drink 250 ml,Herbal Drink 250 ml x1,Beverages,250 ml,1,4.49
+P131,F034,Herbal Drink 250 ml,Herbal Drink 250 ml x6,Beverages,250 ml,6,23.98
+P132,F034,Herbal Drink 250 ml,Herbal Drink 250 ml x12,Beverages,250 ml,12,45.26
+P133,F035,Citrus Drink 250 ml,Citrus Drink 250 ml x1,Beverages,250 ml,1,7.16
+P134,F035,Citrus Drink 250 ml,Citrus Drink 250 ml x6,Beverages,250 ml,6,38.23
+P135,F035,Citrus Drink 250 ml,Citrus Drink 250 ml x12,Beverages,250 ml,12,72.17
+P136,F036,Olive Oil 250 g,Olive Oil 250 g x1,Pantry,250 g,1,3.94
+P137,F036,Olive Oil 250 g,Olive Oil 250 g x6,Pantry,250 g,6,21.04
+P138,F036,Olive Oil 250 g,Olive Oil 250 g x12,Pantry,250 g,12,39.72
+P139,F037,Tomato Sauce 250 g,Tomato Sauce 250 g x1,Pantry,250 g,1,11.92
+P140,F037,Tomato Sauce 250 g,Tomato Sauce 250 g x6,Pantry,250 g,6,63.65
+P141,F037,Tomato Sauce 250 g,Tomato Sauce 250 g x12,Pantry,250 g,12,120.15
+P142,F038,Peanut Butter 250 g,Peanut Butter 250 g x1,Pantry,250 g,1,4.41
+P143,F038,Peanut Butter 250 g,Peanut Butter 250 g x6,Pantry,250 g,6,23.55
+P144,F038,Peanut Butter 250 g,Peanut Butter 250 g x12,Pantry,250 g,12,44.45
+P145,F039,Tahini 250 g,Tahini 250 g x1,Pantry,250 g,1,11.19
+P146,F039,Tahini 250 g,Tahini 250 g x6,Pantry,250 g,6,59.75
+P147,F039,Tahini 250 g,Tahini 250 g x12,Pantry,250 g,12,112.8
+P148,F040,Apple Vinegar 250 g,Apple Vinegar 250 g x1,Pantry,250 g,1,6.26
+P149,F040,Apple Vinegar 250 g,Apple Vinegar 250 g x6,Pantry,250 g,6,33.43
+P150,F040,Apple Vinegar 250 g,Apple Vinegar 250 g x12,Pantry,250 g,12,63.1

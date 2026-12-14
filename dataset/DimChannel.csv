@@ -1,0 +1,6 @@
+﻿ChannelID,ChannelName,BusinessModel,BaseFeeRate,BaseLogisticsPerPack
+CH01,Amazon Vendor,Wholesale,0,0.65
+CH02,Amazon Seller,Marketplace,0.15,2.4
+CH03,Direct Website,D2C,0.025,2.9
+CH04,Marketplace A,Marketplace,0.18,2.2
+CH05,Marketplace B,Marketplace,0.12,2.5

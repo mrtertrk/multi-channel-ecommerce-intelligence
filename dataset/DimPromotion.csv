@@ -1,0 +1,7 @@
+﻿PromotionID,PromotionName,PromotionType
+PR00,No promotion,None
+PR01,Spring Event,Seasonal
+PR02,Summer Event,Seasonal
+PR03,Black Friday,Seasonal
+PR04,Holiday Event,Seasonal
+PR05,Always-on Offer,Tactical
