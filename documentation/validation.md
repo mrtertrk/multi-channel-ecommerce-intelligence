@@ -25,7 +25,7 @@ The supplied synthetic CSV files were independently aggregated for this portfoli
 | ROAS | 3.32 |
 | Target Achievement | 97.58% |
 
-The cancellation measure was revised from line count to distinct order count. All orders in the synthetic source have consistent status across their lines. Growth was revised from a single-month-only measure to a latest-selected-sales-month comparison. December 2025 net sales (€727,856.27) compared with November 2025 (€702,632.02) and December 2024 (€665,524.00) yield 3.59% MoM and 9.37% YoY growth. The final user-provided screenshots show those revised values. An unused measure was removed in the supplied DAX revision.
+The cancellation measure was revised from line count to distinct order count. All orders in the synthetic source have consistent status across their lines. Growth was revised from a single-month-only measure to a latest-selected-sales-month comparison. December 2025 net sales (€727,856.27) compared with November 2025 (€702,632.02) and December 2024 (€665,524.00) yield 3.59% MoM and 9.37% YoY growth. The Executive Overview preview shows those revised values. An unused measure was removed in the supplied DAX revision.
 
 ## Interpretation and scope
 
@@ -40,4 +40,6 @@ The cancellation measure was revised from line count to distinct order count. Al
 
 ## Verification boundaries
 
-The final PBIX archive was checked for ZIP integrity and the five report page definitions were found. The author supplied screenshots from Power BI Desktop after the final revisions. The CSV results above were recomputed separately. Power BI Desktop was not executed during packaging, and the embedded binary model was not independently evaluated for every DAX expression, relationship or filter combination. Refresh paths are local and must be updated on another computer. The original PBIX is included unchanged; review local source paths and file metadata before making the repository public.
+The five report previews were rendered from a Power BI Desktop PDF export. The profitability preview was cropped to the report area. The Swiss redesign changes report styling and layout. The embedded DataModel matches the previous version byte for byte.
+
+The CSV results were recomputed separately. This check does not cover every DAX expression, relationship or filter combination. To refresh the model on another computer, set DatasetPath as described in the README.

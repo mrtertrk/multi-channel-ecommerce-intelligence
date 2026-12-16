@@ -4,6 +4,19 @@ A hands-on Power BI project exploring sales performance, channel economics, prod
 
 ![Executive Overview](screenshots/01-executive-overview.png)
 
+## How much extra volume would a 10% discount require?
+
+In the synthetic pricing scenario on page 5, the goal is €10,000 in contribution profit. Commission is 18% of the actual selling price. Product, logistics and advertising costs total €11.50 per pack.
+
+| Scenario | Selling price | Contribution per pack | Packs needed |
+|---|---:|---:|---:|
+| List price | €18.00 | €3.260 | 3,068 |
+| 10% discount | €16.20 | €1.784 | 5,606 |
+
+The discount requires **2,538 additional packs (+82.7%)** to reach the same target. Before approving the promotion, I would compare that threshold with expected demand and available inventory. The calculation holds unit costs constant and does not predict demand.
+
+To reproduce it, open **Scenario & What-if Analysis** and change the discount from 0% to 10%, leaving the other defaults in place.
+
 ## Business questions
 
 - How are net sales trending against revenue targets?
