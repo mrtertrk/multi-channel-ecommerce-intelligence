@@ -1,8 +1,14 @@
 # Multi-Channel E-Commerce Intelligence
 
-A hands-on Power BI project exploring sales performance, channel economics, product concentration, contribution profitability and pricing decisions across five fictional e-commerce channels.
+A Power BI report for e-commerce teams deciding which channels to review, which products drive sales and how much extra volume a discount would require. The report uses **fully synthetic data** for five fictional channels over 24 months.
 
 ![Executive Overview](screenshots/01-executive-overview.png)
+
+## Business context and objectives
+
+In my marketplace work, I often have to weigh a proposed discount against commissions, logistics and product costs. I built this project to explore those decisions without using company data.
+
+The first four pages help a commercial team trace sales and contribution profit from the overall business down to channels and product families. The final page lets a pricing manager test a proposed promotion against a contribution profit target.
 
 ## How much extra volume would a 10% discount require?
 
@@ -15,31 +21,28 @@ In the synthetic pricing scenario on page 5, the goal is €10,000 in contributi
 
 The discount requires **2,538 additional packs (+82.7%)** to reach the same target. Before approving the promotion, I would compare that threshold with expected demand and available inventory. The calculation holds unit costs constant and does not predict demand.
 
+The model rounds up to whole packs. At the discounted price, each pack contributes €16.20 × (1 − 0.18) − €11.50 = €1.784. Dividing €10,000 by €1.784 gives a minimum of 5,606 packs.
+
 To reproduce it, open **Scenario & What-if Analysis** and change the discount from 0% to 10%, leaving the other defaults in place.
 
-## Business questions
+## Channel findings and next steps
 
-- How are net sales trending against revenue targets?
-- Which sales channels contribute the most revenue and profit, and at what margin?
-- Which product families drive revenue concentration or need closer profitability review?
-- How do product costs, commission, logistics and advertising affect contribution profit?
-- What selling price or sales volume is needed to reach a specified profit or margin?
-
-## Dataset and tools
-
-| Scope | Detail |
+| Finding in the synthetic data | What I would check before acting |
 |---|---|
-| Sales period | January 2024 – December 2025 |
-| Sales lines / distinct orders | 100,000 / 79,356 |
-| Channels | 5 |
-| Product SKUs / families / categories | 150 / 40 / 8 |
-| Return events | 3,628 (including January 2026 returns) |
-| Advertising records | 10,200 monthly channel-SKU records |
-| Target records | 120 monthly channel records |
-| Tools | Power BI Desktop, Power Query (M), DAX, CSV, PBIP/JSON report editing |
-| Currency | EUR, excluding VAT |
+| Amazon Vendor accounts for 66.22% of net sales. | Check which product families account for that concentration and how exposed each is to a decline in channel sales. |
+| Direct Website has the highest contribution margin at 24.38%. | Compare advertising cost per sale and returns across similar products before shifting budget. |
+| Marketplace B has a 7.20% contribution margin. | Compare commission, logistics and advertising as a share of sales for the same product mix before proposing price changes. |
 
-All data is synthetic. Channel names are illustrative; the project does not represent actual company results or marketplace fees.
+| Metric | Result |
+|---|---:|
+| Gross revenue | €17.56M |
+| Net sales | €16.82M |
+| Contribution profit | €2.91M |
+| Contribution margin | 17.29% |
+| Units sold | 3,054,780 |
+| Cancellation rate | 3.45% |
+| Target achievement | 97.58% |
+| December 2025 MoM / YoY net sales growth | 3.59% / 9.37% |
 
 ## Dashboard pages
 
@@ -66,26 +69,31 @@ An interactive per-pack simulator for pricing, discounts, commission, unit costs
 
 ![Scenario & What-if Analysis](screenshots/05-scenario-analysis.png)
 
-## Selected findings (synthetic data)
+## Dataset and tools
 
-| Metric | Result |
-|---|---:|
-| Gross revenue | €17.56M |
-| Net sales | €16.82M |
-| Contribution profit | €2.91M |
-| Contribution margin | 17.29% |
-| Units sold | 3,054,780 |
-| Cancellation rate | 3.45% |
-| Target achievement | 97.58% |
-| December 2025 MoM / YoY net sales growth | 3.59% / 9.37% |
+| Scope | Detail |
+|---|---|
+| Sales period | January 2024 – December 2025 |
+| Sales lines / distinct orders | 100,000 / 79,356 |
+| Channels | 5 |
+| Product SKUs / families / categories | 150 / 40 / 8 |
+| Return events | 3,628 (including January 2026 returns) |
+| Advertising records | 10,200 monthly channel-SKU records |
+| Target records | 120 monthly channel records |
+| Tools | Power BI Desktop, Power Query (M), DAX, CSV, PBIP/JSON report editing |
+| Currency | EUR, excluding VAT |
 
-- Amazon Vendor represents approximately 66.22% of modeled net sales. Direct Website has the highest contribution margin (24.38%). Revenue concentration and margin should therefore be evaluated separately.
-- Marketplace B has a contribution margin of 7.20%, highlighting the value of reviewing the cost structure, rather than judging channels on sales alone.
-- The example scenario (€18 selling price, 18% commission, €8 product cost, €2.50 logistics, €1 advertising, no discount) produces €3.26 contribution per pack and an 18.11% margin. A 20% target margin requires a pre-discount price of approximately €18.55; a €10,000 contribution target requires 3,068 packs at the current simulated economics.
+All data is synthetic. Channel names are illustrative; the project does not represent actual company results or marketplace fees.
 
-## Development approach
+## Scope and limitations
 
-The project was developed through hands-on implementation in Power BI Desktop, including importing and transforming data, establishing relationships, implementing measures, building visuals, and testing scenarios. AI assistance was used for technical guidance, DAX development, troubleshooting, validation, and programmatic report-layout refinement. The focus was on business logic, practical problem-solving, and checking the results rather than memorizing syntax.
+The pricing simulator uses per-pack assumptions independent of historical sales. It holds non-commission costs per pack constant. The required volume is a threshold. Whether a promotion can reach it requires a separate demand estimate and a stock check.
+
+## Development process and AI assistance
+
+I imported and transformed the CSV files in Power Query, set up table relationships, implemented DAX measures, built visuals and tested pricing scenarios in Power BI Desktop. I used AI for technical guidance, DAX development, troubleshooting, validation and programmatic layout adjustments.
+
+One practical lesson was to define the unit behind each metric. An order can contain multiple sales lines, so the cancellation rate uses distinct orders. The pricing simulator uses packs because the costs and selling price are specified per pack.
 
 ## Open the report
 
@@ -101,3 +109,4 @@ GitHub does not render an interactive PBIX report; the screenshots above provide
 - [KPI definitions and assumptions](documentation/kpi-definitions.md)
 - [Validation and limitations](documentation/validation.md)
 - [Original synthetic dataset notes](dataset/README.txt)
+
